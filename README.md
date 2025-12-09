@@ -1,1 +1,1 @@
-# -VOID-Masters-2025
+# VOID-Masters-2025
